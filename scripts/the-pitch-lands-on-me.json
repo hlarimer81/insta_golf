@@ -1,0 +1,59 @@
+{
+  "slug": "the-pitch-lands-on-me",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "The delicate pitch that lands back on my own head.",
+  "beats": [
+    "Mulligan: Soft little pitch.",
+    "Mulligan: Stuck it."
+  ],
+  "setting": "On the fairway with open grass and distant trees behind, both babies full-body in frame.",
+  "action": "Mulligan plays a soft little pitch; the ball pops straight up and drops back down onto his hat. He claims he stuck it as Birdie stares.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan sets up over a chip, 'Soft little pitch.'"
+    },
+    {
+      "from": 2,
+      "to": 3.5,
+      "what": "The ball pops straight up and lands back down on his hat with a plonk."
+    },
+    {
+      "from": 3.5,
+      "to": 4.5,
+      "what": "Silent beat, ball rolling off his brim."
+    },
+    {
+      "from": 4.5,
+      "to": 6,
+      "what": "Mulligan deadpan, 'Stuck it.'"
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "what": "Birdie holds a flat stare."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Soft little pitch."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "Stuck it."
+    }
+  ],
+  "sound": "a soft club tap, a plonk on the hat, birdsong",
+  "seconds": 8,
+  "hashtags": [
+    "#popup",
+    "#chipping",
+    "#touchshot"
+  ],
+  "score": 6,
+  "judge": "Ball landing on hat is a satisfying visual beat.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

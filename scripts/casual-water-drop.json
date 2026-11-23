@@ -1,0 +1,65 @@
+{
+  "slug": "casual-water-drop",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "Every layup still finds the pond somehow.",
+  "beats": [
+    "Mulligan: I'll lay up here.",
+    "Birdie: You're in the water.",
+    "Mulligan: Casual water."
+  ],
+  "setting": "At the edge of a pond with the water and bank clearly behind, both babies full-body on the grassy edge.",
+  "action": "Mulligan announces a safe layup, steps forward, and plops into the ankle-deep water, sitting up dripping to call it casual water.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan by the pond: 'I'll lay up here.'"
+    },
+    {
+      "from": 2,
+      "to": 3.5,
+      "what": "Birdie: 'You're in the water.'"
+    },
+    {
+      "from": 3.5,
+      "to": 5,
+      "what": "Mulligan steps forward and plops into the ankle-deep water"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "what": "Silent: Mulligan sits dripping, hat soggy"
+    },
+    {
+      "from": 6,
+      "to": 9,
+      "what": "Hold: Mulligan indignant, 'Casual water.'"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "I'll lay up here."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "You're in the water."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "Casual water."
+    }
+  ],
+  "sound": "birdsong, a splash, dripping",
+  "seconds": 9,
+  "hashtags": [
+    "#waterhazard",
+    "#layup",
+    "#casualwater",
+    "#pondside"
+  ],
+  "score": 7,
+  "judge": "Plopping into the pond then 'casual water' is a satisfying splash gag.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "mulligan-on-the-mulligan",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "Every round somehow starts with a do-over.",
+  "beats": [
+    "Mulligan: I'm taking a mulligan.",
+    "Birdie: That's your fourth.",
+    "Mulligan: Breakfast ball."
+  ],
+  "setting": "On the tee box between two tee markers with the fairway stretching out behind, both babies full-body in frame on the flat grass.",
+  "action": "Mulligan declares another mulligan while a ball sits on the tee; Birdie counts him out, and on 'breakfast ball' Mulligan swings huge, whiffs, and topples onto the grass.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan waggles confidently: 'I'm taking a mulligan.'"
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "what": "Birdie flatly: 'That's your fourth.'"
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "what": "Mulligan: 'Breakfast ball.' then swings as hard as he can"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "what": "Silent: he whiffs completely and topples sideways, ball still on the tee"
+    },
+    {
+      "from": 7,
+      "to": 9,
+      "what": "Hold: Mulligan lying on the grass staring deadpan at the camera"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "I'm taking a mulligan."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "That's your fourth."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "Breakfast ball."
+    }
+  ],
+  "sound": "birdsong, a club whoosh, a soft grassy plop",
+  "seconds": 9,
+  "hashtags": [
+    "#mulligan",
+    "#teebox",
+    "#breakfastball",
+    "#weekendgolf"
+  ],
+  "score": 7,
+  "judge": "Big whiff and topple lands as a clean visual gag with deadpan hold.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

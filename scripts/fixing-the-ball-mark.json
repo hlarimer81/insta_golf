@@ -1,0 +1,59 @@
+{
+  "slug": "fixing-the-ball-mark",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "Fixing a ball mark and making three new ones.",
+  "beats": [
+    "Mulligan: Fixing my mark.",
+    "Birdie: Good as new."
+  ],
+  "setting": "On the putting green with the hole and flagstick visible, both babies full-body on the grass.",
+  "action": "Mulligan jabs a divot tool at the green to fix his mark and flips a clump of turf straight onto his own face. Birdie deadpans the tag.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan stabs a divot tool into the green, 'Fixing my mark.'"
+    },
+    {
+      "from": 2,
+      "to": 3.5,
+      "what": "The tool levers a clump of turf up that flops onto his face."
+    },
+    {
+      "from": 3.5,
+      "to": 4.5,
+      "what": "Silent beat, grass stuck to his face."
+    },
+    {
+      "from": 4.5,
+      "to": 6,
+      "what": "Birdie deadpan, 'Good as new.'"
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "what": "Mulligan holds the stare, turf on his nose."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Fixing my mark."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "Good as new."
+    }
+  ],
+  "sound": "a turf rip, birdsong, a faint giggle",
+  "seconds": 8,
+  "hashtags": [
+    "#ballmark",
+    "#divottool",
+    "#greenkeeper"
+  ],
+  "score": 6,
+  "judge": "Turf-on-face is a great visual with dry 'Good as new.'",
+  "videoModel": "gemini-omni-1.2-flash"
+}

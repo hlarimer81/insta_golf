@@ -1,0 +1,65 @@
+{
+  "slug": "rotating-honors",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "Somebody always invents a reason to hit first.",
+  "beats": [
+    "Mulligan: I've got the honors.",
+    "Birdie: You lost every hole.",
+    "Mulligan: Rotating honors."
+  ],
+  "setting": "On the tee box with tee markers and the fairway behind, both babies full-body on the flat grass.",
+  "action": "Mulligan claims the honors despite losing every hole; on 'rotating honors' he struts, trips over the tee marker, and plops down.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan steps up: 'I've got the honors.'"
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "what": "Birdie: 'You lost every hole.'"
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "what": "Mulligan: 'Rotating honors.' struts and trips on the tee marker"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "what": "Silent: Mulligan plops onto the grass"
+    },
+    {
+      "from": 7,
+      "to": 9,
+      "what": "Hold: Mulligan sits deadpan facing the camera"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "I've got the honors."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "You lost every hole."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "Rotating honors."
+    }
+  ],
+  "sound": "birdsong, a stumble, a soft plop",
+  "seconds": 9,
+  "hashtags": [
+    "#honors",
+    "#teebox",
+    "#firsttee",
+    "#hackers"
+  ],
+  "score": 6,
+  "judge": "Trip-over-tee-marker plop plays as nice physical honors gag.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

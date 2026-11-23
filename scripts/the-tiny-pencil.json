@@ -1,0 +1,59 @@
+{
+  "slug": "the-tiny-pencil",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "Keeping score with a pencil smaller than my thumb.",
+  "beats": [
+    "Mulligan: Just writing it down.",
+    "Birdie: Teething."
+  ],
+  "setting": "On the fairway with open grass and distant trees behind, both babies full-body in frame.",
+  "action": "Mulligan gnaws a tiny scorecard pencil while claiming to write down his score; it snaps and he topples backward. Birdie delivers the babyhood tag.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan chews the little pencil over a scorecard, 'Just writing it down.'"
+    },
+    {
+      "from": 2,
+      "to": 3.5,
+      "what": "The pencil snaps and he topples backward onto the grass."
+    },
+    {
+      "from": 3.5,
+      "to": 4.5,
+      "what": "Silent beat, half a pencil in his mouth."
+    },
+    {
+      "from": 4.5,
+      "to": 6,
+      "what": "Birdie deadpan, 'Teething.'"
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "what": "Mulligan keeps chewing, blank stare."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Just writing it down."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "Teething."
+    }
+  ],
+  "sound": "a pencil snap, a soft thud, birdsong",
+  "seconds": 8,
+  "hashtags": [
+    "#scorecard",
+    "#teething",
+    "#keepingscore"
+  ],
+  "score": 6,
+  "judge": "Topple plus 'Teething' leans into the babyhood nicely.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

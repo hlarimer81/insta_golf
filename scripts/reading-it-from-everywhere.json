@@ -1,0 +1,64 @@
+{
+  "slug": "reading-it-from-everywhere",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "Reading the putt from all four sides and still missing.",
+  "beats": [
+    "Mulligan: Reading the break.",
+    "Birdie: Just putt."
+  ],
+  "setting": "On the putting green with the hole and flagstick clearly visible, both babies full-body on the grass.",
+  "action": "Mulligan crawls in a full circle around his ball reading the break, gets dizzy and plops over. Birdie deadpans the tag.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan crawls around his ball studying the line, 'Reading the break.'"
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "what": "He keeps circling, wobbling and getting dizzy."
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "what": "Silent beat, swaying on hands and knees."
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "what": "He plops over sideways onto the green."
+    },
+    {
+      "from": 6,
+      "to": 7.5,
+      "what": "Birdie deadpan, 'Just putt.'"
+    },
+    {
+      "from": 7.5,
+      "to": 9,
+      "what": "Mulligan dizzy on his back, blank stare."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Reading the break."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "Just putt."
+    }
+  ],
+  "sound": "birdsong, a soft plop, a faint giggle",
+  "seconds": 9,
+  "hashtags": [
+    "#greenreading",
+    "#slowplay",
+    "#putting"
+  ],
+  "score": 6,
+  "judge": "Dizzy circling green is good physical comedy.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

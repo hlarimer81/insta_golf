@@ -1,0 +1,64 @@
+{
+  "slug": "the-360-lipout",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "The 360 lip-out that takes a year off your life.",
+  "beats": [
+    "Mulligan: In the hole!",
+    "Mulligan: ...Lipout.",
+    "Birdie: Still counts."
+  ],
+  "setting": "On the putting green with the hole and flagstick clearly in frame, both babies full-body on the grass.",
+  "action": "Mulligan putts and throws his arms up celebrating; the ball circles the rim all the way around and spins back out. He flops for the tag and Birdie deadpans.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan putts and raises both arms, 'In the hole!'"
+    },
+    {
+      "from": 2,
+      "to": 3.5,
+      "what": "The ball circles the rim 360 and spins back out, sitting on the lip."
+    },
+    {
+      "from": 3.5,
+      "to": 4.5,
+      "what": "Silent beat, Mulligan frozen mid-celebration."
+    },
+    {
+      "from": 4.5,
+      "to": 6,
+      "what": "Mulligan deflated, '...Lipout.'"
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "what": "Birdie deadpan, 'Still counts.'"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "In the hole!"
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "...Lipout."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "Still counts."
+    }
+  ],
+  "sound": "a putt roll, rim rattle, birdsong",
+  "seconds": 8,
+  "hashtags": [
+    "#lipout",
+    "#putting",
+    "#soclose"
+  ],
+  "score": 6,
+  "judge": "Rim 360 reads well and 'Still counts' button works.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

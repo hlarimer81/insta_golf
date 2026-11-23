@@ -1,0 +1,59 @@
+{
+  "slug": "umbrella-takes-flight",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "The umbrella that defends me right up until the wind.",
+  "beats": [
+    "Mulligan: I'm covered.",
+    "Birdie: Airborne."
+  ],
+  "setting": "On the fairway with open grass and distant trees behind, both babies full-body in frame.",
+  "action": "Mulligan pops open a golf umbrella claiming he's covered; a gust flips it inside out and drags him stumbling across the grass as Birdie deadpans.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan opens a big umbrella, 'I'm covered.'"
+    },
+    {
+      "from": 2,
+      "to": 3.5,
+      "what": "A gust flips the umbrella inside out and drags him stumbling sideways."
+    },
+    {
+      "from": 3.5,
+      "to": 4.5,
+      "what": "Silent beat, mangled umbrella, Mulligan clinging."
+    },
+    {
+      "from": 4.5,
+      "to": 6,
+      "what": "Birdie deadpan, 'Airborne.'"
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "what": "Mulligan holds on, wide deadpan stare."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "I'm covered."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "Airborne."
+    }
+  ],
+  "sound": "a sharp wind gust, umbrella flapping, birdsong",
+  "seconds": 8,
+  "hashtags": [
+    "#windyround",
+    "#umbrellafail",
+    "#weatherdelay"
+  ],
+  "score": 6,
+  "judge": "Umbrella drag is strong visual with a crisp 'Airborne' tag.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

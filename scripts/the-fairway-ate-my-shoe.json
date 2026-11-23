@@ -1,0 +1,59 @@
+{
+  "slug": "the-fairway-ate-my-shoe",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "The soft wet fairway that eats a shoe every round.",
+  "beats": [
+    "Mulligan: Casual water.",
+    "Birdie: That's just mud."
+  ],
+  "setting": "On a soft wet fairway with open grass behind, both babies full-body in frame.",
+  "action": "Mulligan steps into the soggy turf and his foot sticks; he pulls hard, falls back, and leaves one tiny bootie stuck in the mud. Birdie deadpans the tag.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan steps into the soggy turf, foot sticking, 'Casual water.'"
+    },
+    {
+      "from": 2,
+      "to": 3.5,
+      "what": "He yanks his foot and falls back, a bootie left stuck in the mud."
+    },
+    {
+      "from": 3.5,
+      "to": 4.5,
+      "what": "Silent beat, bare foot waving."
+    },
+    {
+      "from": 4.5,
+      "to": 6,
+      "what": "Birdie deadpan, 'That's just mud.'"
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "what": "Mulligan holds the stare clutching his bare foot."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Casual water."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "That's just mud."
+    }
+  ],
+  "sound": "a wet squelch, a soft thud, birdsong",
+  "seconds": 8,
+  "hashtags": [
+    "#wetfairway",
+    "#muddy",
+    "#casualwater"
+  ],
+  "score": 6,
+  "judge": "Lost bootie is a cute visual with a deflating correction.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

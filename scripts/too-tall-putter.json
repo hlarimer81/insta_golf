@@ -1,0 +1,65 @@
+{
+  "slug": "too-tall-putter",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "The putter that owns me on every green.",
+  "beats": [
+    "Mulligan: This putter's money.",
+    "Birdie: It's taller than you.",
+    "Birdie: Too much club."
+  ],
+  "setting": "On the putting green with the hole and its flagstick clearly visible behind, both babies full-body on the flat green.",
+  "action": "Mulligan grips a putter far taller than he is and brags; as he tries to swing it the putter tips and drags him over into a soft topple, and Birdie delivers the tag.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan clutches the tall putter: 'This putter's money.'"
+    },
+    {
+      "from": 2,
+      "to": 3.5,
+      "what": "Birdie: 'It's taller than you.'"
+    },
+    {
+      "from": 3.5,
+      "to": 5,
+      "what": "Mulligan tries to swing, the putter tips and pulls him over"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "what": "Silent: Mulligan sits on the green, putter across his lap"
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "what": "Hold: Birdie deadpan, 'Too much club.'"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "This putter's money."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "It's taller than you."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "Too much club."
+    }
+  ],
+  "sound": "birdsong, a clatter, a soft plop",
+  "seconds": 8,
+  "hashtags": [
+    "#putting",
+    "#wrongclub",
+    "#puttinggreen",
+    "#toomuchclub"
+  ],
+  "score": 6,
+  "judge": "Putter-taller-than-baby topple is a solid visual with a decent tag.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

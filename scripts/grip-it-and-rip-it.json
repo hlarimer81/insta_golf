@@ -1,0 +1,65 @@
+{
+  "slug": "grip-it-and-rip-it",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "The one swing where the club nearly flies farther than the ball.",
+  "beats": [
+    "Mulligan: Grip it and rip it.",
+    "Birdie: You let go.",
+    "Mulligan: Follow-through."
+  ],
+  "setting": "On the tee box with tee markers and fairway behind, both babies full-body on the flat grass.",
+  "action": "Mulligan declares he'll rip it, swings so hard the club slips out of his tiny hands and flies off frame, then calls it follow-through.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan waggles: 'Grip it and rip it.'"
+    },
+    {
+      "from": 2,
+      "to": 3.5,
+      "what": "Mulligan swings, the club slips from his hands and flies out of frame"
+    },
+    {
+      "from": 3.5,
+      "to": 4.5,
+      "what": "Silent: Mulligan stares at his empty hands"
+    },
+    {
+      "from": 4.5,
+      "to": 6,
+      "what": "Birdie: 'You let go.'"
+    },
+    {
+      "from": 6,
+      "to": 9,
+      "what": "Hold: Mulligan deadpan, 'Follow-through.'"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Grip it and rip it."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "You let go."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "Follow-through."
+    }
+  ],
+  "sound": "birdsong, a whoosh, a clatter off frame",
+  "seconds": 9,
+  "hashtags": [
+    "#driver",
+    "#teebox",
+    "#followthrough",
+    "#ripit"
+  ],
+  "score": 7,
+  "judge": "Club flying out of tiny hands is a surprising visual with a good tag.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

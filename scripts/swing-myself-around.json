@@ -1,0 +1,59 @@
+{
+  "slug": "swing-myself-around",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "Swinging so hard I spin myself around.",
+  "beats": [
+    "Mulligan: Full send.",
+    "Birdie: Full spin."
+  ],
+  "setting": "On the tee box with tee markers and the fairway behind, both babies full-body in frame.",
+  "action": "Mulligan winds up for a huge swing and spins a full circle, sitting down hard with the ball still on the tee. Birdie deadpans the tag.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan winds way up, 'Full send.'"
+    },
+    {
+      "from": 2,
+      "to": 3.5,
+      "what": "He swings so hard he spins a full circle and sits down, ball still on the tee."
+    },
+    {
+      "from": 3.5,
+      "to": 4.5,
+      "what": "Silent beat, dizzy on the grass."
+    },
+    {
+      "from": 4.5,
+      "to": 6,
+      "what": "Birdie deadpan, 'Full spin.'"
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "what": "Mulligan sways on the ground, blank stare."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Full send."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "Full spin."
+    }
+  ],
+  "sound": "a big club whoosh, a soft thud, birdsong",
+  "seconds": 8,
+  "hashtags": [
+    "#fullsend",
+    "#overswing",
+    "#teebox"
+  ],
+  "score": 6,
+  "judge": "Full-circle spin lands with the 'Full spin' echo.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

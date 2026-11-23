@@ -1,0 +1,59 @@
+{
+  "slug": "fore-before-contact",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "Yelling fore before I've even made contact.",
+  "beats": [
+    "Mulligan: Fore!",
+    "Birdie: Fore what?"
+  ],
+  "setting": "On the tee box with tee markers and the fairway stretching behind, both babies full-body in frame.",
+  "action": "Mulligan yells fore before he even swings, then whiffs completely with the ball still sitting on the tee. Birdie deadpans the tag.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 1.5,
+      "what": "Mulligan cups his mouth and yells, 'Fore!'"
+    },
+    {
+      "from": 1.5,
+      "to": 3,
+      "what": "He takes a giant swing and whiffs, ball still on the tee."
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "what": "Silent beat, ball sitting untouched."
+    },
+    {
+      "from": 4,
+      "to": 5.5,
+      "what": "Birdie flat, 'Fore what?'"
+    },
+    {
+      "from": 5.5,
+      "to": 7,
+      "what": "Mulligan deadpan, hat slipping slightly, holds the stare."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Fore!"
+    },
+    {
+      "speaker": "Birdie",
+      "line": "Fore what?"
+    }
+  ],
+  "sound": "a club whoosh, a tiny shout, birdsong",
+  "seconds": 7,
+  "hashtags": [
+    "#fore",
+    "#teebox",
+    "#whiff"
+  ],
+  "score": 6,
+  "judge": "Whiff after yelling fore with the tidy 'Fore what?' retort.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

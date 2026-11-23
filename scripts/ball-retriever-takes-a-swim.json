@@ -1,0 +1,59 @@
+{
+  "slug": "ball-retriever-takes-a-swim",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "Every ball retriever ends with me wetter than the ball.",
+  "beats": [
+    "Mulligan: I can reach that.",
+    "Mulligan: ...Hazard."
+  ],
+  "setting": "At the edge of a pond with reeds and still water behind them, both babies full-body in frame on the muddy bank.",
+  "action": "Mulligan extends a telescoping ball retriever over the water as he speaks; the pole springs to full length and yanks him forward into the ankle-deep water. He sits up dripping for the tag as Birdie stares into the camera.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan leans over the water pushing out the retriever, 'I can reach that.'"
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "what": "The pole snaps to full length and pulls him off the bank with a splash into ankle-deep water."
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "what": "Silent beat, Mulligan sits dripping, water dripping off his hat brim."
+    },
+    {
+      "from": 5,
+      "to": 6.5,
+      "what": "Mulligan deadpan, '...Hazard.'"
+    },
+    {
+      "from": 6.5,
+      "to": 8,
+      "what": "Birdie holds a flat stare straight into the camera."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "I can reach that."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "...Hazard."
+    }
+  ],
+  "sound": "pond ripples, a metallic pole extending, a splash, birdsong",
+  "seconds": 8,
+  "hashtags": [
+    "#waterhazard",
+    "#ballretriever",
+    "#soggysocks"
+  ],
+  "score": 6,
+  "judge": "Solid pond-fall visual with a clean deadpan 'Hazard' tag.",
+  "videoModel": "gemini-omni-1.2-flash"
+}
