@@ -21,12 +21,16 @@ source scripts/deploy-tools/aws-tools.sh
 tmp="$(mktemp -d "$PWD/.deploy-role.XXXXXX")"
 trap 'rm -rf "$tmp"' EXIT
 
+# GitHub sends the subject either by name or, with immutable ids turned on,
+# as owner@id/repo@id; accept both, main only.
 cat > "$tmp/trust.json" <<EOF
 {"Version":"2012-10-17","Statement":[{"Effect":"Allow",
  "Principal":{"Federated":"arn:aws:iam::$A:oidc-provider/token.actions.githubusercontent.com"},
  "Action":"sts:AssumeRoleWithWebIdentity",
  "Condition":{"StringEquals":{"token.actions.githubusercontent.com:aud":"sts.amazonaws.com",
-   "token.actions.githubusercontent.com:sub":"repo:hlarimer81/insta_golf:ref:refs/heads/main"}}}]}
+   "token.actions.githubusercontent.com:sub":[
+     "repo:hlarimer81/insta_golf:ref:refs/heads/main",
+     "repo:hlarimer81@16246351/insta_golf@1327115457:ref:refs/heads/main"]}}}]}
 EOF
 
 cat > "$tmp/policy.json" <<EOF
