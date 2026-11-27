@@ -91,16 +91,12 @@ export function buildCaption(reel) {
   const topic = reel.hashtags?.length ? normalizeTags(reel.hashtags) : topicHashtags(reel);
 
   if (reel.kind === "babies") {
-    // The dialogue is in the video, so the caption is the hook and the ask.
-    // Meta wants photorealistic AI video disclosed; saying so up front costs
-    // nothing and beats the post being labeled or limited for hiding it.
+    // The dialogue is in the video, so the caption is just the hook and tags.
     const hashtags = mergeTags(
       topic,
       process.env.IG_HASHTAGS_HUMOR || "#golf #golfmemes #golfhumor #golflife #golfproblems",
     );
-    return [reel.hook, "", "Send this to your golf buddy.", "", "AI-generated video.", "", hashtags].join(
-      "\n",
-    );
+    return [reel.hook, "", hashtags].join("\n");
   }
   if (reel.kind === "joke") {
     // Jokes read as setup → punchline. The escalation beats are on-screen
