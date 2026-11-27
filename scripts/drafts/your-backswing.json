@@ -1,0 +1,37 @@
+{
+  "slug": "your-backswing",
+  "kind": "babies",
+  "style": "talk",
+  "hook": "The buddy who fixes your swing from the cart.",
+  "beats": [
+    "Mulligan: Your backswing's way too fast.",
+    "Birdie: You're strapped in a stroller.",
+    "Mulligan: Great view."
+  ],
+  "setting": "On the fairway, Mulligan buckled into a stroller parked on the short grass, open fairway behind, framed to show both babies.",
+  "action": "Mulligan dispenses a tip while strapped in; Birdie stares back flatly.",
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Your backswing's way too fast."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "You're strapped in a stroller."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "Great view."
+    }
+  ],
+  "sound": "birdsong, stroller wheels creak, a flat beat",
+  "seconds": 8,
+  "hashtags": [
+    "#swingtips",
+    "#cartguy",
+    "#tagafriend",
+    "#babygolf"
+  ],
+  "score": 6,
+  "judge": "Strolled coach giving swing tips is cute but 'Great view' is soft."
+}

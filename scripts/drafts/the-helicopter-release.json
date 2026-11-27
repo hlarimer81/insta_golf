@@ -1,0 +1,59 @@
+{
+  "slug": "the-helicopter-release",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "Swinging so hard the club leaves with the ball.",
+  "beats": [
+    "Mulligan: All of it.",
+    "Birdie: Nice release."
+  ],
+  "setting": "On the tee box, tee markers and the fairway behind, both babies full-body on the flat grass.",
+  "action": "Mulligan takes a giant swing and the club flies out of his hands into the bushes, leaving him holding air. Birdie deadpans the tag.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan winds up big: 'All of it.'"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "what": "He swings and the club flies out of his grip into the bushes."
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "what": "Silence, Mulligan stares at his own empty hands."
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "what": "Birdie, flat: 'Nice release.'"
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "what": "Hold: Mulligan keeps staring at his empty hands into camera."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "All of it."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "Nice release."
+    }
+  ],
+  "sound": "birdsong, a mighty whoosh, a club clattering in brush",
+  "seconds": 8,
+  "hashtags": [
+    "#teebox",
+    "#driver",
+    "#release",
+    "#swingspeed"
+  ],
+  "score": 7,
+  "judge": "Club flying into the bushes with 'Nice release' is a clean golf-term twist."
+}

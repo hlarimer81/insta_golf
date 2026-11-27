@@ -1,0 +1,36 @@
+{
+  "slug": "second-breakfast-ball",
+  "kind": "babies",
+  "style": "talk",
+  "hook": "The breakfast ball is a sacred weekend tradition.",
+  "beats": [
+    "Mulligan: First tee gets a breakfast ball.",
+    "Birdie: You already ate breakfast.",
+    "Mulligan: Second breakfast."
+  ],
+  "setting": "On the first tee box, tee markers beside them and the fairway stretching out behind, framed full-body on the two babies, feet on the grass.",
+  "action": "Mulligan re-tees a ball with a confident nod as he speaks, Birdie frowns under her visor, and Mulligan shrugs on the last line.",
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "First tee gets a breakfast ball."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "You already ate breakfast."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "Second breakfast."
+    }
+  ],
+  "sound": "birdsong, a tee tapping into the ground, a single giggle",
+  "seconds": 8,
+  "hashtags": [
+    "#breakfastball",
+    "#firsttee",
+    "#mulligan"
+  ],
+  "score": 7,
+  "judge": "Second breakfast is a fresh surprise last line tying baby appetite to breakfast ball."
+}

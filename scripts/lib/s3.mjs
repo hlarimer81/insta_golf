@@ -46,3 +46,45 @@ export async function putJson(s3, { bucket, key, data }) {
     }),
   );
 }
+
+/**
+ * Read-modify-write a JSON object without losing a concurrent writer's change.
+ *
+ * Two writers touch queue.json now: the poster Lambda, which holds it for
+ * minutes while Instagram processes a video, and the studio worker, which
+ * appends what it posts. A plain get → put lets whichever finishes second wipe
+ * the other's change, so the put is conditional on the ETag that was read
+ * (If-None-Match: * when the object didn't exist) and `mutate` re-runs on a
+ * fresh read when it loses the race. `mutate` edits the object in place.
+ */
+export async function updateJson(s3, { bucket, key, empty = {}, attempts = 6 }, mutate) {
+  for (let i = 1; ; i++) {
+    let data = structuredClone(empty);
+    let etag = null;
+    try {
+      const res = await s3.send(new GetObjectCommand({ Bucket: bucket, Key: key }));
+      data = JSON.parse(await res.Body.transformToString());
+      etag = res.ETag;
+    } catch (e) {
+      if (!(e.name === "NoSuchKey" || e.$metadata?.httpStatusCode === 404)) throw e;
+    }
+    await mutate(data);
+    try {
+      await s3.send(
+        new PutObjectCommand({
+          Bucket: bucket,
+          Key: key,
+          Body: JSON.stringify(data, null, 2),
+          ContentType: "application/json",
+          ...(etag ? { IfMatch: etag } : { IfNoneMatch: "*" }),
+        }),
+      );
+      return data;
+    } catch (e) {
+      const lost = e.name === "PreconditionFailed" || e.$metadata?.httpStatusCode === 412 ||
+        e.name === "ConditionalRequestConflict" || e.$metadata?.httpStatusCode === 409;
+      if (!lost || i >= attempts) throw e;
+      await new Promise((r) => setTimeout(r, 200 * i + Math.random() * 300));
+    }
+  }
+}

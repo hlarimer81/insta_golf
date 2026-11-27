@@ -1,0 +1,41 @@
+{
+  "slug": "handicap-teething",
+  "kind": "babies",
+  "style": "talk",
+  "hook": "Every sandbagger explaining their handicap.",
+  "beats": [
+    "Birdie: What's your handicap?",
+    "Mulligan: Teething.",
+    "Birdie: Teething isn't a handicap.",
+    "Mulligan: Today it is."
+  ],
+  "setting": "On the fairway with mowed stripes and a green behind them, both babies framed close.",
+  "action": "Birdie asks the question flatly, Mulligan answers with a straight face, and holds firm on the tag while gnawing a tiny fist.",
+  "dialogue": [
+    {
+      "speaker": "Birdie",
+      "line": "What's your handicap?"
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "Teething."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "Teething isn't a handicap."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "Today it is."
+    }
+  ],
+  "sound": "birdsong, a faint teething-ring squeak",
+  "seconds": 10,
+  "hashtags": [
+    "#handicap",
+    "#sandbagger",
+    "#teething"
+  ],
+  "score": 8,
+  "judge": "Teething as handicap is clever and 'Today it is' lands with attitude."
+}

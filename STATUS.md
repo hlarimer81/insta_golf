@@ -1,6 +1,6 @@
 # insta-golf — status
 
-_Last updated: 2026-11-20_
+_Last updated: 2026-11-23_
 
 ## The Instagram credential: next roll by 2027-02-18
 
@@ -172,6 +172,14 @@ then a one-word tag) and talk (a golf-guy brag undercut by being a baby).
   better by the owner, and each rendered in under a minute against several on
   fal.ai. Set the repo variable `BABIES_VIDEO_MODEL` to a fal.ai model to go
   back; nothing else changes.
+- **Needs the repo secret `GEMINI_API_KEY`** (same value as `.env`; add it by
+  hand, since the local GitHub PAT can't write secrets). It was missing when
+  the switch shipped, which went unnoticed until the queue first fell below the
+  floor: the `babies` job failed on 2026-11-21, 22 and 23 with
+  `Missing GEMINI_API_KEY`, leaving 5 posts queued. Added 2026-11-23. Roll it
+  in GitHub whenever the key in `.env` changes. `ANTHROPIC_API_KEY` and
+  `FAL_KEY` (only used if `BABIES_VIDEO_MODEL` points back at fal.ai) are the
+  job's other secrets.
 - **Cost: ~$0.07 per second, ~$0.60 a clip, ~$36 a month at two a day** (was
   ~$0.30/s and ~$80 a month at one a day on Seedance). The per-second rate is
   derived from Google's per-token price, so check it against the first bill.

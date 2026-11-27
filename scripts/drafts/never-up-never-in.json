@@ -1,0 +1,59 @@
+{
+  "slug": "never-up-never-in",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "'Never up, never in,' he said, confidently.",
+  "beats": [
+    "Mulligan: Never up, never in.",
+    "Birdie: Never back."
+  ],
+  "setting": "On the putting green with the hole and its flagstick clearly visible, both babies full-body on the flat green.",
+  "action": "Mulligan declares his mantra and rams the putt; the ball rockets past the hole and off the edge of the green. Birdie delivers the one-word tag.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan stands over the ball, chin up: 'Never up, never in.'"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "what": "He jabs the putter and the ball rockets past the hole off the green."
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "what": "Silence, both babies watch it disappear."
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "what": "Birdie, flat: 'Never back.'"
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "what": "Hold: Mulligan stares after the ball, putter drooping."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Never up, never in."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "Never back."
+    }
+  ],
+  "sound": "birdsong, a putter tap, a fast roll, a distant clatter",
+  "seconds": 8,
+  "hashtags": [
+    "#threeputt",
+    "#puttinggreen",
+    "#lagputt",
+    "#yips"
+  ],
+  "score": 7,
+  "judge": "Ball rocketing off the green plus the 'Never back' reversal lands crisply."
+}

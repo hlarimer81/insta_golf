@@ -1,6 +1,6 @@
 AWSTemplateFormatVersion: "2010-09-09"
 Transform: AWS::Serverless-2016-10-31
-Description: insta-golf — daily Instagram Reels poster (EventBridge → Lambda → S3 + Graph API)
+Description: insta-golf — Instagram Reels poster (EventBridge → Lambda → S3 + Graph API) and the Babies Studio web app
 
 Parameters:
   BucketName:
@@ -16,13 +16,26 @@ Parameters:
     Type: String
     Default: cron(0 13,21 * * ? *)
     Description: When to post (UTC). Default 13:00 and 21:00 UTC (~9am and ~5pm US Eastern).
+  StudioUserEmail:
+    Type: String
+    Description: The one Babies Studio account (Cognito emails it a temporary password on first deploy)
+  AnthropicKeySecretArn:
+    Type: String
+    Description: Secrets Manager ARN of the Anthropic API key (raw, or {"ANTHROPIC_API_KEY":"..."})
+  GeminiKeySecretArn:
+    Type: String
+    Description: Secrets Manager ARN of the Gemini API key (raw, or {"GEMINI_API_KEY":"..."})
+  StudioMaxJobsPerDay:
+    Type: String
+    Default: "10"
+    Description: Most studio videos allowed in any 24 hours (each is a paid render and a public post)
 
 Resources:
   PosterFunction:
     Type: AWS::Serverless::Function
     Properties:
       Handler: poster.handler
-      Runtime: nodejs20.x
+      Runtime: nodejs22.x
       CodeUri: dist/
       Timeout: 600
       MemorySize: 256
@@ -48,7 +61,316 @@ Resources:
             Schedule: !Ref ScheduleExpression
             Description: insta-golf scheduled post (twice daily)
 
+  # ---------------------------------------------------------------------------
+  # Babies Studio: a signed-in web page that writes a babies sketch on a topic
+  # you type, renders it and posts it to Instagram straight away.
+  #
+  #   CloudFront → S3 (the page)   Cognito (sign-in, invite only, TOTP MFA)
+  #   API Gateway HTTP API + JWT authorizer → StudioApiFunction → DynamoDB
+  #                                          ↘ StudioWorkerFunction (async)
+  # ---------------------------------------------------------------------------
+  StudioUserPool:
+    Type: AWS::Cognito::UserPool
+    Properties:
+      UserPoolName: insta-golf-studio
+      UsernameAttributes: [email]
+      AutoVerifiedAttributes: [email]
+      # Invite only: the one account is created below. Nobody can sign up.
+      AdminCreateUserConfig:
+        AllowAdminCreateUserOnly: true
+        InviteMessageTemplate:
+          EmailSubject: Your Babies Studio sign-in
+          EmailMessage: "Babies Studio: sign in as {username} with temporary password {####} — you'll set a real one and an authenticator app on first sign-in."
+      # The page can spend money and post publicly, so a password alone isn't enough.
+      MfaConfiguration: "ON"
+      EnabledMfas: [SOFTWARE_TOKEN_MFA]
+      Policies:
+        PasswordPolicy:
+          MinimumLength: 12
+          RequireLowercase: true
+          RequireUppercase: true
+          RequireNumbers: true
+          RequireSymbols: false
+          TemporaryPasswordValidityDays: 7
+      AccountRecoverySetting:
+        RecoveryMechanisms:
+          - Name: verified_email
+            Priority: 1
+
+  StudioUserPoolDomain:
+    Type: AWS::Cognito::UserPoolDomain
+    Properties:
+      UserPoolId: !Ref StudioUserPool
+      Domain: !Sub insta-golf-studio-${AWS::AccountId}
+
+  StudioUserPoolClient:
+    Type: AWS::Cognito::UserPoolClient
+    Properties:
+      UserPoolId: !Ref StudioUserPool
+      ClientName: studio-web
+      GenerateSecret: false # a browser can't keep one; PKCE stands in for it
+      AllowedOAuthFlowsUserPoolClient: true
+      AllowedOAuthFlows: [code]
+      AllowedOAuthScopes: [openid, email]
+      SupportedIdentityProviders: [COGNITO]
+      CallbackURLs: [!Sub "https://${StudioDistribution.DomainName}/"]
+      LogoutURLs: [!Sub "https://${StudioDistribution.DomainName}/"]
+      ExplicitAuthFlows: [ALLOW_REFRESH_TOKEN_AUTH]
+      PreventUserExistenceErrors: ENABLED
+      EnableTokenRevocation: true
+      AccessTokenValidity: 60
+      IdTokenValidity: 60
+      RefreshTokenValidity: 30
+      TokenValidityUnits:
+        AccessToken: minutes
+        IdToken: minutes
+        RefreshToken: days
+
+  StudioUser:
+    Type: AWS::Cognito::UserPoolUser
+    Properties:
+      UserPoolId: !Ref StudioUserPool
+      Username: !Ref StudioUserEmail
+      DesiredDeliveryMediums: [EMAIL]
+      UserAttributes:
+        - Name: email
+          Value: !Ref StudioUserEmail
+        - Name: email_verified
+          Value: "true"
+
+  StudioJobsTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: id
+          AttributeType: S
+      KeySchema:
+        - AttributeName: id
+          KeyType: HASH
+      PointInTimeRecoverySpecification:
+        PointInTimeRecoveryEnabled: false
+
+  StudioHttpApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      Auth:
+        DefaultAuthorizer: StudioCognito
+        Authorizers:
+          StudioCognito:
+            IdentitySource: $request.header.Authorization
+            JwtConfiguration:
+              issuer: !Sub https://cognito-idp.${AWS::Region}.amazonaws.com/${StudioUserPool}
+              audience: [!Ref StudioUserPoolClient]
+      CorsConfiguration:
+        AllowOrigins: [!Sub "https://${StudioDistribution.DomainName}"]
+        AllowHeaders: [authorization, content-type]
+        AllowMethods: [GET, POST, OPTIONS]
+        MaxAge: 600
+      DefaultRouteSettings:
+        ThrottlingBurstLimit: 10
+        ThrottlingRateLimit: 5
+
+  StudioApiFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: studio-api.handler
+      Runtime: nodejs22.x
+      CodeUri: dist/
+      Timeout: 15
+      MemorySize: 256
+      Description: Babies Studio API (behind the Cognito JWT authorizer)
+      Environment:
+        Variables:
+          JOBS_TABLE: !Ref StudioJobsTable
+          WORKER_FUNCTION: !Ref StudioWorkerFunction
+          S3_BUCKET: !Ref BucketName
+          MAX_JOBS_PER_DAY: !Ref StudioMaxJobsPerDay
+      Policies:
+        - DynamoDBCrudPolicy:
+            TableName: !Ref StudioJobsTable
+        - S3ReadPolicy:
+            BucketName: !Ref BucketName
+        - LambdaInvokePolicy:
+            FunctionName: !Ref StudioWorkerFunction
+      Events:
+        ListJobs:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref StudioHttpApi
+            Method: GET
+            Path: /jobs
+        CreateJob:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref StudioHttpApi
+            Method: POST
+            Path: /jobs
+        GetJob:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref StudioHttpApi
+            Method: GET
+            Path: /jobs/{id}
+        RetryJob:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref StudioHttpApi
+            Method: POST
+            Path: /jobs/{id}/retry
+        RerenderJob:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref StudioHttpApi
+            Method: POST
+            Path: /jobs/{id}/rerender
+        PublishJob:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref StudioHttpApi
+            Method: POST
+            Path: /jobs/{id}/publish
+        DiscardJob:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref StudioHttpApi
+            Method: POST
+            Path: /jobs/{id}/discard
+
+  StudioWorkerFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: studio-worker.handler
+      Runtime: nodejs22.x
+      CodeUri: dist/
+      Timeout: 900
+      MemorySize: 1024
+      Description: Babies Studio worker — writes, renders and posts one job
+      # Never retried by Lambda: a blind retry could pay for a second render or
+      # post twice. Retries go through the studio, which resumes the job.
+      EventInvokeConfig:
+        MaximumRetryAttempts: 0
+        MaximumEventAgeInSeconds: 300
+      Environment:
+        Variables:
+          JOBS_TABLE: !Ref StudioJobsTable
+          S3_BUCKET: !Ref BucketName
+          IG_USER_ID: !Ref IgUserId
+          IG_TOKEN_SECRET: !Ref IgTokenSecretArn
+          ANTHROPIC_KEY_SECRET: !Ref AnthropicKeySecretArn
+          GEMINI_KEY_SECRET: !Ref GeminiKeySecretArn
+          CLOUD_QUEUE_KEY: queue.json
+          BABIES_VIDEO_MODEL: gemini-omni-1.2-flash
+      Policies:
+        - DynamoDBCrudPolicy:
+            TableName: !Ref StudioJobsTable
+        - S3CrudPolicy:
+            BucketName: !Ref BucketName
+        - Statement:
+            - Effect: Allow
+              Action: secretsmanager:GetSecretValue
+              Resource: [!Ref IgTokenSecretArn, !Ref AnthropicKeySecretArn, !Ref GeminiKeySecretArn]
+
+  StudioSiteBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault: { SSEAlgorithm: AES256 }
+
+  StudioSiteBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref StudioSiteBucket
+      PolicyDocument:
+        Statement:
+          - Effect: Allow
+            Principal: { Service: cloudfront.amazonaws.com }
+            Action: s3:GetObject
+            Resource: !Sub ${StudioSiteBucket.Arn}/*
+            Condition:
+              StringEquals:
+                AWS:SourceArn: !Sub arn:aws:cloudfront::${AWS::AccountId}:distribution/${StudioDistribution}
+
+  StudioOriginAccessControl:
+    Type: AWS::CloudFront::OriginAccessControl
+    Properties:
+      OriginAccessControlConfig:
+        Name: !Sub insta-golf-studio-${AWS::StackName}
+        OriginAccessControlOriginType: s3
+        SigningBehavior: always
+        SigningProtocol: sigv4
+
+  StudioSecurityHeaders:
+    Type: AWS::CloudFront::ResponseHeadersPolicy
+    Properties:
+      ResponseHeadersPolicyConfig:
+        Name: !Sub insta-golf-studio-headers-${AWS::StackName}
+        SecurityHeadersConfig:
+          ContentSecurityPolicy:
+            Override: true
+            ContentSecurityPolicy: !Sub >-
+              default-src 'self';
+              script-src 'self';
+              style-src 'self';
+              img-src 'self' data:;
+              media-src https://${BucketName}.s3.amazonaws.com https://${BucketName}.s3.${AWS::Region}.amazonaws.com;
+              connect-src https://*.execute-api.${AWS::Region}.amazonaws.com https://insta-golf-studio-${AWS::AccountId}.auth.${AWS::Region}.amazoncognito.com;
+              frame-ancestors 'none';
+              base-uri 'none';
+              form-action 'self'
+          FrameOptions: { FrameOption: DENY, Override: true }
+          ContentTypeOptions: { Override: true }
+          ReferrerPolicy: { ReferrerPolicy: no-referrer, Override: true }
+          StrictTransportSecurity:
+            AccessControlMaxAgeSec: 31536000
+            IncludeSubdomains: true
+            Override: true
+
+  StudioDistribution:
+    Type: AWS::CloudFront::Distribution
+    Properties:
+      DistributionConfig:
+        Enabled: true
+        Comment: Babies Studio
+        DefaultRootObject: index.html
+        HttpVersion: http2and3
+        PriceClass: PriceClass_100
+        Origins:
+          - Id: site
+            DomainName: !GetAtt StudioSiteBucket.RegionalDomainName
+            OriginAccessControlId: !GetAtt StudioOriginAccessControl.Id
+            S3OriginConfig:
+              OriginAccessIdentity: ""
+        DefaultCacheBehavior:
+          TargetOriginId: site
+          ViewerProtocolPolicy: redirect-to-https
+          AllowedMethods: [GET, HEAD]
+          Compress: true
+          # Managed-CachingDisabled: the page is three small files, and a
+          # deploy should show up on the next reload, not after a TTL.
+          CachePolicyId: 4135ea2d-6df8-44a3-9df3-4b5a84be39ad
+          ResponseHeadersPolicyId: !Ref StudioSecurityHeaders
+
 Outputs:
   PosterFunction:
     Description: Poster Lambda function name
     Value: !Ref PosterFunction
+  StudioUrl:
+    Description: Babies Studio sign-in page
+    Value: !Sub https://${StudioDistribution.DomainName}/
+  StudioApiUrl:
+    Value: !Sub https://${StudioHttpApi}.execute-api.${AWS::Region}.amazonaws.com
+  StudioCognitoDomain:
+    Value: !Sub https://${StudioUserPoolDomain}.auth.${AWS::Region}.amazoncognito.com
+  StudioClientId:
+    Value: !Ref StudioUserPoolClient
+  StudioSiteBucket:
+    Value: !Ref StudioSiteBucket
+  StudioDistributionId:
+    Value: !Ref StudioDistribution

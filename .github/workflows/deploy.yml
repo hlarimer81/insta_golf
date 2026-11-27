@@ -1,0 +1,91 @@
+name: Deploy to AWS
+
+# Builds and deploys the whole stack (poster + Babies Studio) and publishes the
+# studio page, the same as running `npm run deploy` locally. Runs when a push
+# to main changes something that ends up in AWS; the daily top-up commits only
+# add scripts/*.json and don't trigger it. "Run workflow" deploys by hand.
+on:
+  push:
+    branches: [main]
+    paths:
+      - lambda/**
+      - scripts/lib/**
+      - web/studio/**
+      - template.yaml
+      - package.json
+      - package-lock.json
+      - scripts/deploy-studio.sh
+      - .github/workflows/deploy.yml
+  workflow_dispatch:
+
+# One deploy at a time; a second push waits instead of racing CloudFormation.
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+permissions:
+  id-token: write   # assume the deploy role via OIDC
+  contents: read
+
+env:
+  AWS_REGION: us-east-1
+  # Trusted only for workflow runs on main, so other branches and PRs can't deploy.
+  AWS_ROLE: arn:aws:iam::103690404054:role/insta-golf-github-deploy
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+
+      - uses: aws-actions/setup-sam@v2
+        with:
+          use-installer: true
+      - uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: ${{ env.AWS_ROLE }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      # samconfig.toml is gitignored (it holds the sign-in email), so CI writes
+      # its own. The email is a repo secret, which keeps it masked in these
+      # public logs; the rest are ids, not secrets.
+      - name: Write SAM settings
+        env:
+          STUDIO_USER_EMAIL: ${{ secrets.STUDIO_USER_EMAIL }}
+        run: |
+          test -n "$STUDIO_USER_EMAIL" || { echo "Set the STUDIO_USER_EMAIL repo secret." >&2; exit 1; }
+          cat > samconfig.toml <<EOF
+          version = 0.1
+
+          [default.deploy.parameters]
+          template_file = "template.yaml"
+          stack_name = "insta-golf-poster"
+          capabilities = ["CAPABILITY_IAM"]
+          resolve_s3 = true
+          fail_on_empty_changeset = false
+
+          [default.deploy.parameters.parameter_overrides]
+          BucketName = "insta-golf-103690404054-us-east-1-an"
+          IgUserId = "17841443383985367"
+          IgTokenSecretArn = "arn:aws:secretsmanager:us-east-1:103690404054:secret:insta-golf/ig-token-lYSoob"
+          ScheduleExpression = "cron(0 13,21 * * ? *)"
+          StudioUserEmail = "$STUDIO_USER_EMAIL"
+          AnthropicKeySecretArn = "arn:aws:secretsmanager:us-east-1:103690404054:secret:ANTROPIC_API_KEY-S82iNt"
+          GeminiKeySecretArn = "arn:aws:secretsmanager:us-east-1:103690404054:secret:GEMINI_API_KEY-zOyiMn"
+          StudioMaxJobsPerDay = "10"
+
+          [default.global.parameters]
+          region = "us-east-1"
+          EOF
+
+      - name: Deploy
+        env:
+          DEPLOY_PROFILE: ""
+          SAM_CLI_TELEMETRY: "0"
+        run: bash scripts/deploy-studio.sh

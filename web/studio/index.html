@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Babies Studio</title>
+  <link rel="stylesheet" href="studio.css">
+  <script src="config.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="bar">
+    <h1>Babies Studio</h1>
+    <button id="signout" class="link" hidden>Sign out</button>
+  </header>
+
+  <main id="app" hidden>
+    <form id="make" class="card" autocomplete="off">
+      <label for="topic">What's the bit?</label>
+      <input id="topic" name="topic" required minlength="3" maxlength="300"
+             placeholder="A headline, a trend, a thing that happened">
+
+      <label for="context">Context <span class="hint">(optional, helps with fresh news)</span></label>
+      <textarea id="context" name="context" rows="3" maxlength="2000"
+                placeholder="Two or three sentences on what happened, so Birdie and Mulligan get the reference"></textarea>
+
+      <details class="costumes" open>
+        <summary>Costumes <span class="hint">(who are they playing?)</span></summary>
+        <label for="birdieOutfit">Birdie dressed as</label>
+        <input id="birdieOutfit" name="birdieOutfit" maxlength="300"
+               placeholder="e.g. the quarterback: black-and-gold #8 jersey">
+        <label for="mulliganOutfit">Mulligan dressed as</label>
+        <input id="mulliganOutfit" name="mulliganOutfit" maxlength="300"
+               placeholder="e.g. the coach: headset, team windbreaker, visor">
+        <label class="check"><input type="checkbox" name="autoDress" checked>
+          Let Claude pick costumes for any I leave blank</label>
+        <p class="hint">Be specific for fresh news (team, colours, jersey number); Claude's idea of who plays where can be out of date. Names are fine here; they're turned into a clothing description, since the video model won't draw real people.</p>
+      </details>
+
+      <label for="hashtags">Extra hashtags <span class="hint">(optional, up to 10)</span></label>
+      <input id="hashtags" name="hashtags" maxlength="400" autocapitalize="off" spellcheck="false"
+             placeholder="#steelers #nfl #packers">
+
+      <fieldset>
+        <legend>Kind of sketch</legend>
+        <label class="pill"><input type="radio" name="style" value="slapstick" checked> Slapstick</label>
+        <label class="pill"><input type="radio" name="style" value="talk"> Talk</label>
+        <label class="pill"><input type="radio" name="style" value="mix"> Either</label>
+      </fieldset>
+
+      <label class="check"><input type="checkbox" name="review" checked>
+        Preview before posting: stop after rendering so I can watch it, edit the prompt and re-render, then post</label>
+
+      <button id="go" type="submit" class="primary">Make it</button>
+      <p class="hint">About 3–8 minutes to render. About $0.50–$0.90 a video, and the same again for each re-render. Without preview it goes straight to Instagram.</p>
+      <p id="formError" class="error" role="alert" hidden></p>
+    </form>
+
+    <section>
+      <h2>Recent</h2>
+      <ul id="jobs" class="jobs"></ul>
+      <p id="empty" class="hint" hidden>Nothing yet. Your first bit goes here.</p>
+    </section>
+  </main>
+
+  <dialog id="detail">
+    <div class="dialog-body">
+      <button class="link close" data-close>Close</button>
+      <div id="detailBody"></div>
+    </div>
+  </dialog>
+
+  <p id="status" class="center hint">Signing you in…</p>
+</body>
+</html>

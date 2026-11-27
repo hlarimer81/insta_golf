@@ -1,0 +1,37 @@
+{
+  "slug": "im-visualizing",
+  "kind": "babies",
+  "style": "talk",
+  "hook": "The guy who takes six practice swings.",
+  "beats": [
+    "Birdie: Just hit it already.",
+    "Mulligan: I'm visualizing the shot.",
+    "Birdie: It's bedtime."
+  ],
+  "setting": "On the tee box, between the tee markers with the fairway behind, framed to show both babies.",
+  "action": "Mulligan takes slow practice waggles while Birdie taps a tiny foot impatiently.",
+  "dialogue": [
+    {
+      "speaker": "Birdie",
+      "line": "Just hit it already."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "I'm visualizing the shot."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "It's bedtime."
+    }
+  ],
+  "sound": "birdsong, a club waggle, an impatient sigh",
+  "seconds": 9,
+  "hashtags": [
+    "#slowplay",
+    "#practiceswings",
+    "#bedtime",
+    "#babygolf"
+  ],
+  "score": 7,
+  "judge": "'It's bedtime' snaps the visualizing bit shut nicely."
+}

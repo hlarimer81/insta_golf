@@ -1,0 +1,42 @@
+{
+  "slug": "all-of-them",
+  "kind": "babies",
+  "style": "talk",
+  "hook": "Every scorecard after the hole from hell.",
+  "beats": [
+    "Birdie: What'd you make on that one?",
+    "Mulligan: ...All the fingers.",
+    "Birdie: You can't even count.",
+    "Mulligan: Exactly."
+  ],
+  "setting": "On the fairway, a little pencil scorecard in hand, the mowed fairway and a distant flag behind them, framed full-body, feet on the grass.",
+  "action": "Birdie looks over expectantly while Mulligan holds up both chubby hands at the end.",
+  "dialogue": [
+    {
+      "speaker": "Birdie",
+      "line": "What'd you make on that one?"
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "...All the fingers."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "You can't even count."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "Exactly."
+    }
+  ],
+  "sound": "birdsong, a soft breeze, a deadpan beat",
+  "seconds": 9,
+  "hashtags": [
+    "#scorecard",
+    "#snowman",
+    "#weekendgolf",
+    "#babygolf"
+  ],
+  "score": 7,
+  "judge": "Baby literally can't count pays off with a crisp 'Exactly.'"
+}

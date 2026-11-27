@@ -93,9 +93,9 @@ interrupted, re-running resumes the same request rather than paying twice, and
 an existing video is never regenerated without `--force`.
 
 **Watch every clip before you queue it.** Video models get hands, faces and
-physics wrong, and a bad take is just `--force` away. Captions say
-"AI-generated video", since Meta expects photorealistic AI video to be
-disclosed. `npm run render`, `rerender` and `refresh:bg` all skip babies
+physics wrong, and a bad take is just `--force` away. Captions are the hook
+plus hashtags (no AI-disclosure line; add one by hand if you want it).
+`npm run render`, `rerender` and `refresh:bg` all skip babies
 sketches, so they can't overwrite a generated clip with a text Reel.
 They run on autopilot in their own lane: `npm run stage:babies -- --count N`
 writes, renders and queues N of them at 20:00 UTC (the 21:00 poster firing),
@@ -168,6 +168,53 @@ Publishing needs a few credentials in `.env` (see `.env.example`):
 3. An **S3 bucket** plus AWS credentials (`AWS_REGION`, `AWS_ACCESS_KEY_ID`,
    `AWS_SECRET_ACCESS_KEY`, `S3_BUCKET`). The IAM user needs `s3:PutObject` /
    `s3:GetObject` on the bucket. The bucket can stay private.
+
+## Babies Studio (make one now, from anywhere)
+
+A signed-in web page for ad hoc babies Reels on whatever's funny today. Type a
+topic (a headline, a trend) plus optional context, pick slapstick or talk, and
+the studio writes a pool of sketches with the same writer, rules and judge as
+`npm run babies`. It keeps the judge's top pick, renders it on Gemini Omni Flash
+and **posts it to Instagram straight away**: no review gate and no queue slot.
+The post is recorded in `queue.json` as a published babies entry, so
+`npm run stats` and the weekly report count it.
+
+```
+CloudFront → S3 (web/studio/)        Cognito: invite-only, password + authenticator app
+API Gateway (JWT authorizer) → studio-api Lambda → DynamoDB jobs
+                                    ↘ studio-worker Lambda: write → judge → render → post
+```
+
+- **Preview before posting** (a checkbox, remembered per browser): the job
+  stops after rendering. You watch the video, see the exact prompt the video model
+  got, edit the prompt and/or caption, and then **Post it**, **Re-render**
+  (up to 5 takes a job; each is a paid render) or **Discard**.
+- **Costumes and hashtags:** optional outfits per baby (turned into clothing
+  descriptions with no real names) and up to 10 extra hashtags, which lead the caption.
+- **Cost:** about $0.50–0.90 a video (Claude plus ~$0.07/s of Omni Flash).
+  `StudioMaxJobsPerDay` (default 10) caps how many any 24 hours can start.
+- **Failures:** every step saves its result on the job, so **Retry** on a failed
+  or stuck job picks up where it stopped. It never pays for a second sketch or
+  render. Lambda's own retries are off for the same reason.
+- **queue.json** now has two writers, the poster and the studio. Both write
+  through `updateJson` (`scripts/lib/s3.mjs`), a conditional put that re-reads
+  and retries if the other got in first. The local `enqueue` commands still
+  write unconditionally, so don't run them while a studio job is posting.
+- **Repeats:** studio sketches are saved to `s3://…/studio/sketches/`, not
+  `scripts/`. The studio avoids its own last 40, but the scheduled generator
+  doesn't see them.
+
+**First-time setup:**
+
+1. Create two Secrets Manager secrets (us-east-1), `ANTHROPIC_API_KEY` and
+   `GEMINI_API_KEY`, each holding its key, either as the raw value or as a key/value pair.
+2. `npm run build:lambda && sam deploy --guided --profile deployer`, giving
+   `StudioUserEmail` (your sign-in), `AnthropicKeySecretArn` and `GeminiKeySecretArn`.
+   `deploy-studio-step2.sh` does this non-interactively.
+3. `STACK_NAME=<your stack> npm run deploy:studio` publishes the page and prints
+   its URL. Use this for every later deploy as well.
+4. Sign in with the temporary password Cognito emailed. You then set a password
+   and scan a QR code with an authenticator app.
 
 ## Cloud automation (daily poster)
 

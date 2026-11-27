@@ -12,31 +12,14 @@
  * CLOUD_QUEUE_KEY (default queue.json), MAX_POSTS_PER_RUN (default 1),
  * GRAPH_API_VERSION, S3_URL_TTL, IG_POLL_ATTEMPTS, IG_POLL_INTERVAL_MS.
  */
-import { SecretsManagerClient, GetSecretValueCommand } from "@aws-sdk/client-secrets-manager";
-import { makeS3, presignGet, getJson, putJson } from "../scripts/lib/s3.mjs";
+import { makeS3, presignGet, getJson, updateJson } from "../scripts/lib/s3.mjs";
 import {
   graphPublish,
   graphPublishCarousel,
   graphPublishImage,
 } from "../scripts/lib/instagram.mjs";
-
-let cachedToken;
-async function getToken(region) {
-  if (process.env.IG_ACCESS_TOKEN) return process.env.IG_ACCESS_TOKEN;
-  if (cachedToken) return cachedToken;
-  const sm = new SecretsManagerClient({ region });
-  const res = await sm.send(new GetSecretValueCommand({ SecretId: process.env.IG_TOKEN_SECRET }));
-  let value = res.SecretString ?? "";
-  // Accept either a raw token or a JSON blob like {"IG_ACCESS_TOKEN": "..."}.
-  try {
-    const j = JSON.parse(value);
-    value = j.IG_ACCESS_TOKEN ?? j.token ?? value;
-  } catch {
-    /* raw string token */
-  }
-  cachedToken = value;
-  return value;
-}
+// Accepts a raw token or a JSON blob like {"IG_ACCESS_TOKEN": "..."}.
+import { getIgToken as getToken } from "./secrets.mjs";
 
 export async function handler() {
   const region = process.env.AWS_REGION;
@@ -110,7 +93,16 @@ export async function handler() {
       console.error(`Failed ${e.slug}: ${e.error}`);
     }
     // Persist after each item so a mid-batch failure doesn't lose state.
-    await putJson(s3, { bucket, key: queueKey, data: queue });
+    // Conditional, on a fresh read: the studio worker may have appended a post
+    // while this one was processing, and a blind put of the copy read at the
+    // start would erase it.
+    await updateJson(s3, { bucket, key: queueKey, empty: { entries: [] } }, (q) => {
+      q.entries ??= [];
+      const live = q.entries.find(
+        (x) => x.slug === e.slug && x.publishAt === e.publishAt && (x.type ?? "reel") === (e.type ?? "reel"),
+      );
+      if (live) Object.assign(live, { status: e.status, mediaId: e.mediaId, postedAt: e.postedAt, error: e.error });
+    });
   }
 
   return { posted };

@@ -6,17 +6,44 @@
  * model still won't draw them identically twice, but identical wording gets
  * close enough to read as the same two characters.
  */
-export const CAST = {
-  Birdie:
-    "a chubby one-year-old baby in a tiny white polo onesie and a pink golf visor, " +
-    "very serious about golf, furrowed little brow",
-  Mulligan:
-    "a slightly bigger one-year-old baby in an argyle onesie and an oversized navy bucket hat " +
-    "that keeps slipping over his eyes, wildly overconfident",
+export const BABIES = {
+  Birdie: {
+    body: "a chubby one-year-old baby",
+    outfit: "a tiny white polo onesie and a pink golf visor",
+    manner: "very serious about golf, furrowed little brow",
+  },
+  Mulligan: {
+    body: "a slightly bigger one-year-old baby",
+    outfit: "an argyle onesie and an oversized navy bucket hat that keeps slipping over his eyes",
+    manner: "wildly overconfident",
+  },
 };
+
+/**
+ * The cast as described to the writer and the video model, with either baby's
+ * outfit swapped for a costume when `wardrobe` names one ({Birdie, Mulligan},
+ * plain clothing descriptions). The studio dresses them for topical bits; the
+ * scheduled lane never passes a wardrobe and gets the house outfits.
+ */
+export function castFor(wardrobe = {}) {
+  const line = (name) => {
+    const b = BABIES[name];
+    // The cast line already says "<body> in …", so a costume written as a
+    // whole phrase ("a baby in a black jersey…", "wearing a jersey…") would
+    // read "in a baby in a black jersey". Keep just the clothing.
+    const costume = (typeof wardrobe?.[name] === "string" ? wardrobe[name].trim() : "")
+      .replace(/^(?:(?:an?|the)\s+)?(?:[\w-]+\s+){0,3}?(?:baby|toddler|infant)\s+(?:in|wearing|dressed in)\s+/i, "")
+      .replace(/^(?:wearing|dressed in|in)\s+/i, "");
+    return `${b.body} in ${costume || b.outfit}, ${b.manner}`;
+  };
+  return { Birdie: line("Birdie"), Mulligan: line("Mulligan") };
+}
+
+export const CAST = castFor();
 
 /** The text-to-video prompt for a sketch written by scripts/babies.mjs. */
 export function videoPrompt(sketch) {
+  const cast = castFor(sketch.wardrobe);
   // Dialogue goes in double quotes: that is what Seedance (and Veo) read as
   // speech to generate and lip-sync, rather than as scene description.
   const lines = sketch.dialogue.map((d) => `${d.speaker} says: "${d.line}"`).join(" ");
@@ -29,7 +56,12 @@ export function videoPrompt(sketch) {
     "Photorealistic, vertical 9:16 handheld smartphone video, bright natural daylight on a",
     "lush golf course, background in focus enough to recognize the part of the course,",
     "one continuous shot with no cuts.",
-    `Two babies: Birdie, ${CAST.Birdie}; and Mulligan, ${CAST.Mulligan}.`,
+    `Two babies: Birdie, ${cast.Birdie}; and Mulligan, ${cast.Mulligan}.`,
+    // A costume is how a topical bit says who the babies are playing, so the
+    // video model is told to keep it on screen for the whole clip.
+    ...(sketch.wardrobe?.Birdie || sketch.wardrobe?.Mulligan
+      ? ["Their outfits are exactly as described, clearly visible and identical in every frame."]
+      : []),
     `Setting: ${sentence(sketch.setting)}`,
     // Recurring video-model mistakes: greens floating at the babies' waist,
     // two cups in one shot, and the tee peg stuck in the cup. Video models
