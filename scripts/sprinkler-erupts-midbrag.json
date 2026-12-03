@@ -1,0 +1,65 @@
+{
+  "slug": "sprinkler-erupts-midbrag",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "The sprinkler head knows the exact second you're over your ball.",
+  "beats": [
+    "Mulligan: Nothing but pure contact here.",
+    "Birdie: Rough conditions.",
+    "Mulligan: ...Rain delay."
+  ],
+  "setting": "On the fairway with mowed stripes running to a distant green, a sprinkler head poking from the grass beside the babies, framed full-body with their feet on the turf.",
+  "action": "Mulligan settles over his ball bragging about his pure lie when the sprinkler erupts and drenches him. He sits dripping as Birdie stares.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan addresses the ball: 'Nothing but pure contact here.'"
+    },
+    {
+      "from": 2,
+      "to": 3.5,
+      "what": "The sprinkler erupts and soaks Mulligan, who plops onto the wet grass."
+    },
+    {
+      "from": 3.5,
+      "to": 4.5,
+      "what": "Silence; water drips off his soggy bucket hat."
+    },
+    {
+      "from": 4.5,
+      "to": 6,
+      "what": "Birdie deadpans: 'Rough conditions.'"
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "what": "Mulligan, dripping: '...Rain delay.' He holds a soaked deadpan into the camera."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Nothing but pure contact here."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "Rough conditions."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "...Rain delay."
+    }
+  ],
+  "sound": "birdsong, a sudden hiss of sprinkler spray, a wet splat",
+  "seconds": 8,
+  "hashtags": [
+    "#sprinklerhead",
+    "#weekendgolfer",
+    "#wetandwild",
+    "#baby"
+  ],
+  "score": 6,
+  "judge": "Sprinkler drench is a solid visual but the delayed third-line deadpan is familiar.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

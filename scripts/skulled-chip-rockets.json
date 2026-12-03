@@ -1,0 +1,65 @@
+{
+  "slug": "skulled-chip-rockets",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "The little chip that leaves the zip code.",
+  "beats": [
+    "Mulligan: Soft little chip, land it gentle.",
+    "Birdie: Still going.",
+    "Mulligan: ...Carries well."
+  ],
+  "setting": "On the fairway just short of the green, a flagstick visible ahead, the babies framed full-body with feet on the turf.",
+  "action": "Mulligan promises a soft little chip, swings, and the ball screams off low over the green and out of frame. Both babies track it.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan stands over it: 'Soft little chip, land it gentle.'"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "what": "He swings; the ball rockets low off frame."
+    },
+    {
+      "from": 3,
+      "to": 4.5,
+      "what": "Silence; both babies watch it sail away."
+    },
+    {
+      "from": 4.5,
+      "to": 6,
+      "what": "Birdie: 'Still going.'"
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "what": "Mulligan, deadpan: '...Carries well.' He holds the stare."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Soft little chip, land it gentle."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "Still going."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "...Carries well."
+    }
+  ],
+  "sound": "birdsong, a sharp club click, a whistling ball fading out",
+  "seconds": 8,
+  "hashtags": [
+    "#skulled",
+    "#chipshot",
+    "#bladedit",
+    "#golfbaby"
+  ],
+  "score": 6,
+  "judge": "Rocketed chip with both tracking it plays, though it's a familiar whiff beat.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

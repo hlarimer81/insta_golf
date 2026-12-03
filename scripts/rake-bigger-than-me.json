@@ -1,0 +1,60 @@
+{
+  "slug": "rake-bigger-than-me",
+  "kind": "babies",
+  "style": "talk",
+  "hook": "I always leave the bunker nicer than I found it.",
+  "beats": [
+    "Mulligan: Always leave it nice.",
+    "Mulligan: ...Raked."
+  ],
+  "setting": "Both babies stand in a sand bunker, the sandy lip rising behind them, feet in the sand, full-body framing.",
+  "action": "Mulligan drags a rake far bigger than himself across the sand as he brags; the rake snags and tips him over into a soft plop, and he sits up indignant.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan drags the oversized rake across the sand: 'Always leave it nice.'"
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "what": "The rake snags; Mulligan tips backward into a soft sandy plop."
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "what": "Silence; sand settling, hat knocked askew."
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "what": "Mulligan sits up, deadpan: '...Raked.'"
+    },
+    {
+      "from": 7,
+      "to": 9,
+      "what": "Hold: Mulligan sitting indignant in the sand, rake across his lap."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Always leave it nice."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "...Raked."
+    }
+  ],
+  "sound": "birdsong, rake dragging sand, a soft plop, a flat silence",
+  "seconds": 9,
+  "hashtags": [
+    "#bunkerrake",
+    "#sandtrap",
+    "#etiquette",
+    "#leaveitbetter"
+  ],
+  "score": 7,
+  "judge": "Oversized rake tipping him over is pure visual slapstick that lands.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

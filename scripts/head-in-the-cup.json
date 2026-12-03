@@ -1,0 +1,65 @@
+{
+  "slug": "head-in-the-cup",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "The hole is deeper than I am tall, apparently.",
+  "beats": [
+    "Mulligan: I'll just grab that one.",
+    "Mulligan: ...I'm good.",
+    "Birdie: Stuck."
+  ],
+  "setting": "On the putting green with the hole and flagstick clearly visible and a ball resting beside the cup, the babies framed full-body with feet on the green.",
+  "action": "Mulligan reaches into the cup for his ball, overbalances, and tips head-first with his feet in the air, legs wiggling. Birdie flatly notes he's stuck.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan leans toward the hole: 'I'll just grab that one.'"
+    },
+    {
+      "from": 2,
+      "to": 3.5,
+      "what": "He reaches into the cup, tips forward, feet flipping up."
+    },
+    {
+      "from": 3.5,
+      "to": 4.5,
+      "what": "Silence; his legs wiggle in the air."
+    },
+    {
+      "from": 4.5,
+      "to": 6,
+      "what": "Mulligan, muffled: '...I'm good.'"
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "what": "Birdie, deadpan: 'Stuck.' Hold on the wiggling feet."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "I'll just grab that one."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "...I'm good."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "Stuck."
+    }
+  ],
+  "sound": "birdsong, a muffled grunt, tiny feet kicking air",
+  "seconds": 8,
+  "hashtags": [
+    "#inthehole",
+    "#tapin",
+    "#golfbaby",
+    "#soclose"
+  ],
+  "score": 7,
+  "judge": "Head-first in the cup with wiggling feet is a strong held visual gag.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

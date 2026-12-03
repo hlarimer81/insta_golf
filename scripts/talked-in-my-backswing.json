@@ -1,0 +1,65 @@
+{
+  "slug": "talked-in-my-backswing",
+  "kind": "babies",
+  "style": "talk",
+  "hook": "Somebody always breathes during my backswing.",
+  "beats": [
+    "Mulligan: Quiet in my backswing.",
+    "Mulligan: You talked.",
+    "Birdie: I burped."
+  ],
+  "setting": "Both babies stand full-body on the tee box, a ball teed up, tee markers and fairway behind, grass under their feet.",
+  "action": "Mulligan waggles over the ball demanding quiet; Birdie lets out a loud burp mid-swing, Mulligan whiffs completely, and they trade a quick blame.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan waggles over the ball: 'Quiet in my backswing.'"
+    },
+    {
+      "from": 2,
+      "to": 3.5,
+      "what": "Birdie lets out a loud belly burp."
+    },
+    {
+      "from": 3.5,
+      "to": 5,
+      "what": "Mulligan swings and whiffs; ball still on the tee. Silence."
+    },
+    {
+      "from": 5,
+      "to": 6.5,
+      "what": "Mulligan: 'You talked.' Birdie: 'I burped.'"
+    },
+    {
+      "from": 6.5,
+      "to": 8,
+      "what": "Hold: Mulligan deadpan at the untouched ball."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Quiet in my backswing."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "You talked."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "I burped."
+    }
+  ],
+  "sound": "birdsong, a club whoosh, a loud baby burp, a flat silence",
+  "seconds": 8,
+  "hashtags": [
+    "#backswing",
+    "#distractions",
+    "#whiff",
+    "#firsttee"
+  ],
+  "score": 7,
+  "judge": "Burp-whiff is a true baby physical gag with a punchy blame exchange.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

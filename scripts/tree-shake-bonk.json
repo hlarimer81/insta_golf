@@ -1,0 +1,65 @@
+{
+  "slug": "tree-shake-bonk",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "The ball's up in the tree, and the tree always wins.",
+  "beats": [
+    "Mulligan: I see it, right up there.",
+    "Birdie: Found it.",
+    "Mulligan: ...Unplayable."
+  ],
+  "setting": "Among trees off the fairway in long rough grass, leafy trunks around the babies, framed full-body with their feet on the grass.",
+  "action": "Mulligan shakes a small trunk to dislodge his ball; it drops and bonks his hat, and he plops down. Birdie flatly announces it found.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan points up: 'I see it, right up there.'"
+    },
+    {
+      "from": 2,
+      "to": 3.5,
+      "what": "He grabs the trunk and shakes it hard."
+    },
+    {
+      "from": 3.5,
+      "to": 4.5,
+      "what": "The ball drops, bonks his bucket hat, and he plops onto the grass; silence."
+    },
+    {
+      "from": 4.5,
+      "to": 6,
+      "what": "Birdie: 'Found it.'"
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "what": "Mulligan, sitting and blinking: '...Unplayable.' He holds."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "I see it, right up there."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "Found it."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "...Unplayable."
+    }
+  ],
+  "sound": "rustling leaves, a hollow bonk, a soft plop",
+  "seconds": 8,
+  "hashtags": [
+    "#inthetrees",
+    "#unplayable",
+    "#treble",
+    "#golfbaby"
+  ],
+  "score": 6,
+  "judge": "Ball bonking the hat lands physically but 'Unplayable' is a muted tag.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

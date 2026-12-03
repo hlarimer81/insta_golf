@@ -1,0 +1,65 @@
+{
+  "slug": "goose-steals-ball",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "The course geese have a lower handicap than me.",
+  "beats": [
+    "Mulligan: Easy carry over the pond.",
+    "Birdie: The goose took it.",
+    "Mulligan: ...Free drop."
+  ],
+  "setting": "At the pond's edge with water behind and a ball resting on the grass, the babies framed full-body with feet on the bank.",
+  "action": "Mulligan lines up a carry over the water when a goose waddles in, snatches his ball, and waddles off. Mulligan reaches but it's gone.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan eyes the water: 'Easy carry over the pond.'"
+    },
+    {
+      "from": 2,
+      "to": 3.5,
+      "what": "A goose waddles up, grabs the ball, and waddles off."
+    },
+    {
+      "from": 3.5,
+      "to": 4.5,
+      "what": "Silence; Mulligan stares after the goose."
+    },
+    {
+      "from": 4.5,
+      "to": 6,
+      "what": "Birdie: 'The goose took it.'"
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "what": "Mulligan, deadpan: '...Free drop.' He holds."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Easy carry over the pond."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "The goose took it."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "...Free drop."
+    }
+  ],
+  "sound": "pond lapping, a goose honk, waddling footsteps",
+  "seconds": 8,
+  "hashtags": [
+    "#coursegeese",
+    "#waterhazard",
+    "#lostball",
+    "#golfbaby"
+  ],
+  "score": 7,
+  "judge": "Goose stealing the ball is a surprising, clearly visible gag with a dry tag.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

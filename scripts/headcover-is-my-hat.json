@@ -1,0 +1,65 @@
+{
+  "slug": "headcover-is-my-hat",
+  "kind": "babies",
+  "style": "talk",
+  "hook": "I can never find my driver headcover.",
+  "beats": [
+    "Mulligan: Can't find my headcover.",
+    "Birdie: That's your hat.",
+    "Mulligan: ...Protected."
+  ],
+  "setting": "Both babies stand full-body on the tee box, tee markers and the fairway behind them, feet on the grass.",
+  "action": "Mulligan pats around searching for his headcover; Birdie points out it's his hat, and Mulligan pulls his bucket hat off his own head and jams it onto the driver, standing bareheaded and squinting.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan pats around, puzzled: 'Can't find my headcover.'"
+    },
+    {
+      "from": 2,
+      "to": 3.5,
+      "what": "Birdie points at his head: 'That's your hat.'"
+    },
+    {
+      "from": 3.5,
+      "to": 5,
+      "what": "Silence; Mulligan pulls the bucket hat off and pushes it onto the driver head."
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "what": "Mulligan, bareheaded, squinting in the sun: '...Protected.'"
+    },
+    {
+      "from": 7,
+      "to": 9,
+      "what": "Hold: Mulligan squinting at the camera, the club wearing his hat."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Can't find my headcover."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "That's your hat."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "...Protected."
+    }
+  ],
+  "sound": "birdsong, a light breeze, a flat silence",
+  "seconds": 9,
+  "hashtags": [
+    "#headcover",
+    "#driver",
+    "#bareheaded",
+    "#teebox"
+  ],
+  "score": 7,
+  "judge": "Jamming his own hat on the driver is a surprising visual payoff.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

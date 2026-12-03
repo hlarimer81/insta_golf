@@ -1,0 +1,65 @@
+{
+  "slug": "walk-eighteen-carry-me",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "I always say I'll walk it, then beg for a ride.",
+  "beats": [
+    "Mulligan: I'm walking all eighteen today.",
+    "Birdie: You walked three feet.",
+    "Mulligan: ...Carry me."
+  ],
+  "setting": "On the fairway with a distant green behind, the babies framed full-body with feet on the turf.",
+  "action": "Mulligan declares he'll walk all eighteen, takes two wobbly steps, plops down, and reaches both arms up to be carried.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan sets off: 'I'm walking all eighteen today.'"
+    },
+    {
+      "from": 2,
+      "to": 3.5,
+      "what": "He takes two wobbly steps and plops onto his bottom."
+    },
+    {
+      "from": 3.5,
+      "to": 4.5,
+      "what": "Silence; he reaches both arms up."
+    },
+    {
+      "from": 4.5,
+      "to": 6,
+      "what": "Birdie: 'You walked three feet.'"
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "what": "Mulligan, arms up: '...Carry me.' He holds, reaching."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "I'm walking all eighteen today."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "You walked three feet."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "...Carry me."
+    }
+  ],
+  "sound": "birdsong, two wobbly footsteps, a soft plop",
+  "seconds": 8,
+  "hashtags": [
+    "#walkingthecourse",
+    "#carryme",
+    "#babysteps",
+    "#golfbaby"
+  ],
+  "score": 6,
+  "judge": "Walks three feet then arms up uses the baby being a baby nicely.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

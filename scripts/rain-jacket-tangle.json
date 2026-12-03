@@ -1,0 +1,65 @@
+{
+  "slug": "rain-jacket-tangle",
+  "kind": "babies",
+  "style": "talk",
+  "hook": "I'm always ready for whatever the weather does.",
+  "beats": [
+    "Mulligan: Always prepared for weather.",
+    "Birdie: It's sunny.",
+    "Mulligan: ...Cozy."
+  ],
+  "setting": "Both babies stand full-body on the open fairway under a bright sky, the course visible behind them, feet on the grass.",
+  "action": "Mulligan yanks a rain jacket over his head and gets his arms hopelessly tangled while bragging; Birdie points out the sun, and Mulligan stays stuck and flailing.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan yanks a jacket over his head, muffled: 'Always prepared for weather.'"
+    },
+    {
+      "from": 2,
+      "to": 3.5,
+      "what": "Birdie flat: 'It's sunny.'"
+    },
+    {
+      "from": 3.5,
+      "to": 5,
+      "what": "Mulligan flails, head stuck in the jacket. Silence."
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "what": "Mulligan muffled from inside: '...Cozy.'"
+    },
+    {
+      "from": 7,
+      "to": 9,
+      "what": "Hold: Mulligan still tangled, one arm waving in the air."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Always prepared for weather."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "It's sunny."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "...Cozy."
+    }
+  ],
+  "sound": "birdsong, rustling nylon, muffled baby voice, a flat silence",
+  "seconds": 9,
+  "hashtags": [
+    "#raingear",
+    "#waterproof",
+    "#alwaysprepared",
+    "#stuck"
+  ],
+  "score": 7,
+  "judge": "Baby tangled in a jacket flailing is a strong held physical gag.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

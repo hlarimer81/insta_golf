@@ -1,0 +1,65 @@
+{
+  "slug": "muddy-towel-wipe",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "Wiping my club with the filthiest towel in the county.",
+  "beats": [
+    "Mulligan: Gotta keep the clubs clean.",
+    "Birdie: Dirtier.",
+    "Mulligan: ...Shining."
+  ],
+  "setting": "On the fairway with a distant green behind, a mud-caked towel in Mulligan's hands, the babies framed full-body with feet on the turf.",
+  "action": "Mulligan proudly wipes his iron with a filthy towel, smearing a brown streak across it and his own face. Birdie stares flatly.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan buffs the club: 'Gotta keep the clubs clean.'"
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "what": "He wipes with the muddy towel, smearing brown across the club and swiping his own face."
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "what": "Silence; mud streaked across his cheeks."
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "what": "Birdie: 'Dirtier.'"
+    },
+    {
+      "from": 7,
+      "to": 9,
+      "what": "Mulligan, muddy deadpan: '...Shining.' He holds."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Gotta keep the clubs clean."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "Dirtier."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "...Shining."
+    }
+  ],
+  "sound": "birdsong, a squeaky rub of towel on metal, flat silence",
+  "seconds": 9,
+  "hashtags": [
+    "#clubcleaning",
+    "#muddymess",
+    "#gearhead",
+    "#golfbaby"
+  ],
+  "score": 6,
+  "judge": "Mud smeared across his own face reads well, 'Shining' is a fine button.",
+  "videoModel": "gemini-omni-1.2-flash"
+}
