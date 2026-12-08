@@ -1,0 +1,69 @@
+{
+  "slug": "four-hundred-dollar-shades",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "The prescription golf sunglasses I still can't see out of.",
+  "beats": [
+    "Mulligan: Four hundred dollar shades.",
+    "Birdie: You missed.",
+    "Mulligan: Too dark."
+  ],
+  "setting": "On the tee box between tee markers with a ball on a tee and the fairway behind, both babies full-body on the grass.",
+  "action": "Mulligan lowers oversized sunglasses over his eyes, swings blind, and whiffs completely with the ball still on the tee.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2.5,
+      "what": "Mulligan slides on huge sunglasses: 'Four hundred dollar shades.'"
+    },
+    {
+      "from": 2.5,
+      "to": 4,
+      "what": "He swings blind and whiffs, ball still on the tee."
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "what": "Silent beat, ball sitting untouched."
+    },
+    {
+      "from": 5,
+      "to": 6.5,
+      "what": "Birdie: 'You missed.'"
+    },
+    {
+      "from": 6.5,
+      "to": 8,
+      "what": "Mulligan, deadpan: 'Too dark.'"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "what": "Hold on Mulligan in giant shades, staring."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Four hundred dollar shades."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "You missed."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "Too dark."
+    }
+  ],
+  "sound": "birdsong, a club whoosh, silence",
+  "seconds": 9,
+  "hashtags": [
+    "#golfsunglasses",
+    "#whiff",
+    "#teebox"
+  ],
+  "score": 7,
+  "judge": "Blind whiff plus 'Too dark' is a clean surprise.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

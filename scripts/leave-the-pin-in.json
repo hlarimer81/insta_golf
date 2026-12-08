@@ -1,0 +1,65 @@
+{
+  "slug": "leave-the-pin-in",
+  "kind": "babies",
+  "style": "talk",
+  "hook": "I always leave the pin in. It helps.",
+  "beats": [
+    "Birdie: Want the pin out?",
+    "Mulligan: Leave it. It helps.",
+    "Mulligan: ...Helped."
+  ],
+  "setting": "On the putting green, hole and flagstick clearly in frame, both babies full-body on the green.",
+  "action": "Birdie offers to pull the pin, Mulligan insists it helps, and his putt clanks off the flagstick and ricochets away.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Birdie holds the flagstick, 'Want the pin out?'"
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "what": "Mulligan confident, 'Leave it. It helps.'"
+    },
+    {
+      "from": 4,
+      "to": 5.5,
+      "what": "Mulligan taps a putt; the ball clanks the pin and caroms off the green."
+    },
+    {
+      "from": 5.5,
+      "to": 6.5,
+      "what": "Silent beat, both babies watching it roll away."
+    },
+    {
+      "from": 6.5,
+      "to": 9,
+      "what": "Mulligan deadpan: '...Helped.' Hold."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Birdie",
+      "line": "Want the pin out?"
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "Leave it. It helps."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "...Helped."
+    }
+  ],
+  "sound": "birdsong, a metallic flagstick clank, a ball rolling",
+  "seconds": 9,
+  "hashtags": [
+    "#pinin",
+    "#flagstick",
+    "#puttingtips",
+    "#rulesofgolf"
+  ],
+  "score": 7,
+  "judge": "Pin carom with the dry '...Helped' is a satisfying golf-specific gag.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

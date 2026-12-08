@@ -1,0 +1,65 @@
+{
+  "slug": "ranger-says-pick-it-up",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "The ranger has lapped us twice already.",
+  "beats": [
+    "Birdie: Ranger says pick up the pace.",
+    "Mulligan: Tell him I'm sprinting.",
+    "Birdie: You moved one inch."
+  ],
+  "setting": "On the fairway, open mown grass behind them with a cart path curving off into the distance, babies full-body in frame.",
+  "action": "Birdie relays that the ranger wants speed; Mulligan brags he's sprinting, drops to a crawl, and inches forward a hair while Birdie calls out exactly how far he got.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2.5,
+      "what": "Birdie glances back nervously, 'Ranger says pick up the pace.'"
+    },
+    {
+      "from": 2.5,
+      "to": 4.5,
+      "what": "Mulligan puffs up, 'Tell him I'm sprinting.'"
+    },
+    {
+      "from": 4.5,
+      "to": 6,
+      "what": "Mulligan drops to hands and knees and crawls one tiny inch, straining."
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "what": "Silent beat, Mulligan grunting in place."
+    },
+    {
+      "from": 7,
+      "to": 9,
+      "what": "Birdie flat: 'You moved one inch.' Mulligan keeps churning, going nowhere. Hold."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Birdie",
+      "line": "Ranger says pick up the pace."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "Tell him I'm sprinting."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "You moved one inch."
+    }
+  ],
+  "sound": "birdsong, distant cart hum, tiny baby grunts",
+  "seconds": 9,
+  "hashtags": [
+    "#slowplay",
+    "#theranger",
+    "#paceofplay",
+    "#weekendhacker"
+  ],
+  "score": 6,
+  "judge": "Crawling-sprint visual is cute and baby, but the inch line lands mid-action.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "i-have-plenty-of-tees",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "I have a hundred tees and zero when I need one.",
+  "beats": [
+    "Mulligan: I've got plenty of tees.",
+    "Birdie: Had."
+  ],
+  "setting": "On the tee box between two tee markers with the fairway stretching out behind, both babies full-body on the grass.",
+  "action": "Mulligan reaches into his onesie pocket for a tee and yanks out a whole fistful that scatter everywhere; he bends to grab them and tips over onto the grass.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2.5,
+      "what": "Mulligan digs in his pocket, bragging 'I've got plenty of tees.'"
+    },
+    {
+      "from": 2.5,
+      "to": 4,
+      "what": "A fistful of tees flies out and scatters across the grass."
+    },
+    {
+      "from": 4,
+      "to": 5.5,
+      "what": "Mulligan bends after them and tips sideways with a soft plop."
+    },
+    {
+      "from": 5.5,
+      "to": 6.5,
+      "what": "Silent beat, bucket hat settling over one eye."
+    },
+    {
+      "from": 6.5,
+      "to": 8,
+      "what": "Birdie, deadpan: 'Had.'"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "what": "Mulligan lies in the grass staring up, hold."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "I've got plenty of tees."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "Had."
+    }
+  ],
+  "sound": "birdsong, tees clattering, a soft grassy plop",
+  "seconds": 9,
+  "hashtags": [
+    "#teebox",
+    "#lostmytees",
+    "#weekendgolf"
+  ],
+  "score": 6,
+  "judge": "Fun spill but 'Had' is a thin one-word tag.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

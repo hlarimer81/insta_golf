@@ -1,0 +1,59 @@
+{
+  "slug": "lets-check-the-wind",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "Tossing grass to check the wind that blows it in my face.",
+  "beats": [
+    "Mulligan: Let's check the wind.",
+    "Mulligan: Dead calm."
+  ],
+  "setting": "On the fairway with open grass and trees in the distance behind, both babies full-body on the grass.",
+  "action": "Mulligan tears up a handful of grass and tosses it up to check the wind; it blows straight back into his face.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2.5,
+      "what": "Mulligan rips up grass: 'Let's check the wind.'"
+    },
+    {
+      "from": 2.5,
+      "to": 4,
+      "what": "He tosses it up and it blows back all over his face."
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "what": "Silent beat, grass stuck to his cheeks, Birdie giggling."
+    },
+    {
+      "from": 5,
+      "to": 6.5,
+      "what": "Mulligan spits a blade out: 'Dead calm.'"
+    },
+    {
+      "from": 6.5,
+      "to": 8,
+      "what": "Hold on Mulligan's grass-covered deadpan."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Let's check the wind."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "Dead calm."
+    }
+  ],
+  "sound": "birdsong, a breeze, a baby giggle",
+  "seconds": 8,
+  "hashtags": [
+    "#windcheck",
+    "#fairwaygolf",
+    "#prettygolf"
+  ],
+  "score": 6,
+  "judge": "Grass-in-face is visual but the wind gag is well-worn.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

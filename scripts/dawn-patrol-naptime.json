@@ -1,0 +1,70 @@
+{
+  "slug": "dawn-patrol-naptime",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "Nobody should book a 7am tee time.",
+  "beats": [
+    "Mulligan: Dawn patrol. I live for this.",
+    "Birdie: You get two naps.",
+    "Mulligan: Not today—",
+    "Birdie: Front nine's naptime."
+  ],
+  "setting": "On the tee box with tee markers and the fairway stretching out behind, both babies full-body on the grass.",
+  "action": "Mulligan brags about loving the early tee time, Birdie reminds him he naps twice, and mid-sentence he yawns and tips over asleep on the grass.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan stands tall by the marker, 'Dawn patrol. I live for this.'"
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "what": "Birdie flat, 'You get two naps.'"
+    },
+    {
+      "from": 4,
+      "to": 5.5,
+      "what": "Mulligan: 'Not today—' breaking into a giant yawn."
+    },
+    {
+      "from": 5.5,
+      "to": 7,
+      "what": "Mulligan slowly tips sideways onto the grass, eyes drooping shut. Silent."
+    },
+    {
+      "from": 7,
+      "to": 9,
+      "what": "Birdie deadpans to camera: 'Front nine's naptime.' Hold on sleeping Mulligan."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Dawn patrol. I live for this."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "You get two naps."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "Not today—"
+    },
+    {
+      "speaker": "Birdie",
+      "line": "Front nine's naptime."
+    }
+  ],
+  "sound": "early birdsong, a big baby yawn, a soft plop",
+  "seconds": 9,
+  "hashtags": [
+    "#teetime",
+    "#dawnpatrol",
+    "#naptime",
+    "#firsttee"
+  ],
+  "score": 6,
+  "judge": "Tip-over-asleep gag plays, though nap premise flirts with the banned example.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

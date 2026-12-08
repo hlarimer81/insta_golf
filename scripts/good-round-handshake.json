@@ -1,0 +1,65 @@
+{
+  "slug": "good-round-handshake",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "The 18th green handshake after a round that broke me.",
+  "beats": [
+    "Mulligan: Good round. Great playing.",
+    "Birdie: You lost every hole.",
+    "Mulligan: ...Rematch."
+  ],
+  "setting": "On the putting green with the flagstick in the hole, both babies full-body on the green.",
+  "action": "Mulligan extends a hand for a sporting handshake, Birdie reminds him he lost every hole, and he leans in to shake and topples face-first onto the green.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2.5,
+      "what": "Mulligan extends a chubby hand, 'Good round. Great playing.'"
+    },
+    {
+      "from": 2.5,
+      "to": 4.5,
+      "what": "Birdie flat, 'You lost every hole.'"
+    },
+    {
+      "from": 4.5,
+      "to": 6,
+      "what": "Mulligan leans in to shake and topples forward onto the green."
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "what": "Silent beat, face in the grass."
+    },
+    {
+      "from": 7,
+      "to": 9,
+      "what": "Mulligan lifts his head: '...Rematch.' Hold."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Good round. Great playing."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "You lost every hole."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "...Rematch."
+    }
+  ],
+  "sound": "birdsong, a soft plop on the green",
+  "seconds": 9,
+  "hashtags": [
+    "#eighteenthhole",
+    "#goodgame",
+    "#rematch",
+    "#matchplay"
+  ],
+  "score": 6,
+  "judge": "Handshake face-plant with '...Rematch' is a familiar but functional topple.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

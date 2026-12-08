@@ -1,0 +1,59 @@
+{
+  "slug": "marking-the-only-thing-i-sank",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "Marking my ball on a green I'm about to three-putt anyway.",
+  "beats": [
+    "Mulligan: Just marking it.",
+    "Birdie: First thing you've sunk all day."
+  ],
+  "setting": "On a putting green with the hole and flagstick clearly in frame behind them, both babies full-body on the flat grass.",
+  "action": "Mulligan crouches and flicks a coin marker toward his ball; the coin trickles past the ball and drops into the cup, and both babies stare.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2.5,
+      "what": "Mulligan crouches and flicks a coin marker, saying 'Just marking it.'"
+    },
+    {
+      "from": 2.5,
+      "to": 4,
+      "what": "The coin trickles across the green and plops into the hole."
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "what": "Both babies stare silently at the cup."
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "what": "Birdie, flatly: 'First thing you've sunk all day.'"
+    },
+    {
+      "from": 7,
+      "to": 9,
+      "what": "Mulligan holds a deadpan stare straight into the camera."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Just marking it."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "First thing you've sunk all day."
+    }
+  ],
+  "sound": "birdsong, a tiny coin tink, a soft rattle in the cup",
+  "seconds": 9,
+  "hashtags": [
+    "#puttingproblems",
+    "#ballmarker",
+    "#threeputt"
+  ],
+  "score": 8,
+  "judge": "Coin accidentally sinks, and the deadpan tag lands as a surprise.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

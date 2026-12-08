@@ -1,0 +1,69 @@
+{
+  "slug": "give-it-a-run",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "The uphill putt that comes right back to your shoes.",
+  "beats": [
+    "Mulligan: Give it a run.",
+    "Birdie: It came back.",
+    "Mulligan: Loyal."
+  ],
+  "setting": "On a sloped putting green with the hole and flagstick clearly visible uphill, both babies full-body on the grass.",
+  "action": "Mulligan putts up the slope; the ball climbs, stalls short, and trickles all the way back to his feet.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2,
+      "what": "Mulligan strokes a putt up the slope: 'Give it a run.'"
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "what": "The ball climbs, stalls, and rolls back down to his feet."
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "what": "Silent beat, both babies watching the ball stop."
+    },
+    {
+      "from": 5,
+      "to": 6.5,
+      "what": "Birdie: 'It came back.'"
+    },
+    {
+      "from": 6.5,
+      "to": 8,
+      "what": "Mulligan, deadpan to camera: 'Loyal.'"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "what": "Hold on Mulligan's flat stare."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "Give it a run."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "It came back."
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "Loyal."
+    }
+  ],
+  "sound": "birdsong, a soft putter tap, grass roll",
+  "seconds": 9,
+  "hashtags": [
+    "#uphillputt",
+    "#neverup",
+    "#puttingproblems"
+  ],
+  "score": 6,
+  "judge": "Ball-returns gag with cute 'Loyal' button, but familiar.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

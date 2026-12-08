@@ -1,0 +1,59 @@
+{
+  "slug": "ill-knock-it-down",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "The ball stuck in the tree, and now the club's up there too.",
+  "beats": [
+    "Mulligan: I'll knock it down.",
+    "Birdie: Now two things are up there."
+  ],
+  "setting": "Among the trees off the fairway with a leafy tree overhead, both babies full-body on the long grass.",
+  "action": "Mulligan hurls a club up to knock his ball out of the tree; the club lodges in the branches and he stares up.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2.5,
+      "what": "Mulligan winds up and throws a club up into the tree: 'I'll knock it down.'"
+    },
+    {
+      "from": 2.5,
+      "to": 4,
+      "what": "The club lodges in the branches next to the ball."
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "what": "Silent beat, both babies craning up at the tree."
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "what": "Birdie: 'Now two things are up there.'"
+    },
+    {
+      "from": 7,
+      "to": 9,
+      "what": "Hold on Mulligan's deadpan, still looking up."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "I'll knock it down."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "Now two things are up there."
+    }
+  ],
+  "sound": "birdsong, a whoosh, rustling branches",
+  "seconds": 9,
+  "hashtags": [
+    "#inthetrees",
+    "#treetrouble",
+    "#lostball"
+  ],
+  "score": 7,
+  "judge": "Club stuck in tree and 'Now two things are up there' is a genuine laugh.",
+  "videoModel": "gemini-omni-1.2-flash"
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "its-right-here-somewhere-2",
+  "kind": "babies",
+  "style": "slapstick",
+  "hook": "Searching tall rough that swallows me whole.",
+  "beats": [
+    "Mulligan: It's right here somewhere.",
+    "Birdie: Mulligan?",
+    "Mulligan: It's gone."
+  ],
+  "setting": "In tall rough grass up past the babies' heads off the fairway, both babies full-body in the grass.",
+  "action": "Mulligan wades into the deep rough searching and sinks out of sight, only his bucket hat showing, then pops up with grass stuck all over his hat.",
+  "timeline": [
+    {
+      "from": 0,
+      "to": 2.5,
+      "what": "Mulligan wades into the deep rough: 'It's right here somewhere.'"
+    },
+    {
+      "from": 2.5,
+      "to": 4,
+      "what": "He sinks down out of sight, only his bucket hat showing."
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "what": "Silent beat, grass swaying, Birdie peering in."
+    },
+    {
+      "from": 5,
+      "to": 6.5,
+      "what": "Birdie: 'Mulligan?'"
+    },
+    {
+      "from": 6.5,
+      "to": 8,
+      "what": "Mulligan pops up grass-covered: 'It's gone.'"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "what": "Hold on Mulligan's grassy deadpan to camera."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mulligan",
+      "line": "It's right here somewhere."
+    },
+    {
+      "speaker": "Birdie",
+      "line": "Mulligan?"
+    },
+    {
+      "speaker": "Mulligan",
+      "line": "It's gone."
+    }
+  ],
+  "sound": "birdsong, rustling grass, a muffled grunt",
+  "seconds": 9,
+  "hashtags": [
+    "#therough",
+    "#lostball",
+    "#deepgrass"
+  ],
+  "score": 7,
+  "judge": "Disappearing into rough is a strong sight gag with good timing.",
+  "videoModel": "gemini-omni-1.2-flash"
+}
